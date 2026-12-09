@@ -1,0 +1,8 @@
+{
+  "appId": "REPLACE_WITH_ARPITS_CHOSEN_PACKAGE_ID",
+  "appName": "Vitality",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
