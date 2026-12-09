@@ -1,0 +1,17 @@
+{
+  "name": "vitality",
+  "version": "1.0.0",
+  "description": "Vitality \u2014 the AI-first calorie tracker built for India. Snap your plate; it is logged.",
+  "private": true,
+  "scripts": {
+    "sync": "npx cap sync android",
+    "build:aab": "cd android && ./gradlew bundleRelease"
+  },
+  "dependencies": {
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/android": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0"
+  }
+}
